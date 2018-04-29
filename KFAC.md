@@ -29,5 +29,5 @@ probabilistic models of backprop, 2017](https://csc2541-f17.github.io/slides/lec
 - [4] [Shun-ichi Amari, Natural Gradient Works Efficiently in Learning, 1998](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.452.7280&rep=rep1&type=pdf)
 - [5] [自然勾配近似法を起点としたバッチ正規化の数理的理解, 木脇太一, 2017](https://kaigi.org/jsai/webprogram/2017/pdf/1151.pdf)
 - [6] [大沢K-FAC解説スライド](https://drive.google.com/open?id=10RF71qWHUXh1i-OtIliMeRmvzphXruFK) 
-- [7] [自然勾配学習法-学 習 空 間 の 幾何 学,甘利俊一,2001](https://www.jstage.jst.go.jp/article/sicejl1962/40/10/40_10_735/_pdf) 
+- [7] [自然勾配学習法-学習空間の幾何学,甘利俊一,2001](https://www.jstage.jst.go.jp/article/sicejl1962/40/10/40_10_735/_pdf) 
 
